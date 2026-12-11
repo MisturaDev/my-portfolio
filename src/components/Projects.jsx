@@ -73,6 +73,7 @@ const projects = [
       'Socket.io',
       'Paystack',
     ],
+    appStore: 'https://apps.apple.com/ng/app/sabiguy/id6823533596',
     playStore: 'https://play.google.com/store/apps/details?id=com.sabiguy.mobile',
     screenshots: [
       '/sabi-1.jpeg',
@@ -81,6 +82,23 @@ const projects = [
       '/sabi-4.jpeg',
       '/sabi-5.jpeg',
       '/sabi-6.jpeg',
+    ],
+  },
+  {
+    title: 'Auvra',
+    year: '2026',
+    type: 'Mobile Application',
+    summary:
+      'Contributed to a mobile application designed to preserve cultural heritage through technology, enabling individuals, families, and communities to document and protect oral traditions, languages, family histories, and creative works. Worked on the onboarding experience, private vault functionality, and other core app features.',
+    stack: ['React Native', 'Expo', 'TypeScript', 'Redux'],
+    playStore: 'https://play.google.com/store/apps/details?id=com.desco.auvra',
+    screenshots: [
+      '/A-1.jpeg',
+      '/A-2.jpeg',
+      '/A-3.jpeg',
+      '/A-4.jpeg',
+      '/A-5.jpeg',
+      '/A-6.jpeg',
     ],
   },
   {
@@ -120,22 +138,6 @@ const projects = [
       '/cvgen.png',
       '/Innogen.png',
       '/gateway.png',
-    ],
-  },
-  {
-    title: 'Auvra',
-    year: '2026',
-    type: 'Mobile Application',
-    summary:
-      'Contributed to the development of a cross-platform mobile application designed to securely preserve cultural heritage, built with React Native and Expo. Worked on the onboarding experience and private vault functionality, alongside features including Lens AI transcription flows, verified record badges, and wallet payments.',
-    stack: ['React Native', 'Expo', 'TypeScript', 'Redux'],
-    screenshots: [
-      '/A-1.jpeg',
-      '/A-2.jpeg',
-      '/A-3.jpeg',
-      '/A-4.jpeg',
-      '/A-5.jpeg',
-      '/A-6.jpeg',
     ],
   },
   {
